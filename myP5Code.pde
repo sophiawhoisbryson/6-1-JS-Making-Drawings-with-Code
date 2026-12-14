@@ -12,8 +12,8 @@ void draw(){
   
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
   ellipse(50,50,100,80);
-  
-
+  ellipse(52,119.5,100,81);
+ellipse(55,100,100,81)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
